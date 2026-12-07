@@ -1,7 +1,7 @@
 # Anatomy of a Lean Proof
 
 This repository has the Lean code for the blog post
-[Anatomy of a Lean Proof](https://agostbiro.net/posts/2026-10-anatomy-of-a-lean-proof/).
+[Anatomy of a Lean Proof for Software Engineers](https://agostbiro.net/posts/2026-10-anatomy-of-a-lean-proof/).
 
 The code solves Problem 1.32 from
 [Introduction to the Theory of Computation](https://math.mit.edu/~sipser/book.html)

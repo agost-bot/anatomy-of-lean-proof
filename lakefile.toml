@@ -2,6 +2,9 @@ name = "anatomy-of-lean-proof"
 version = "0.1.0"
 defaultTargets = ["AnatomyOfLeanProof"]
 
+# Run `lake lint` to lint the library with Batteries. Batteries comes with Mathlib.
+lintDriver = "batteries/runLinter"
+
 [[require]]
 name = "mathlib"
 git = "https://github.com/leanprover-community/mathlib4"

@@ -15,4 +15,4 @@ jobs:
         with:
           build: true
           test: false
-          lint: false
+          lint: true
